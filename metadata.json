@@ -1,0 +1,5 @@
+{
+  "name": "SS Mobile_Google_Reviews_page",
+  "description": "A mobile-first, aesthetically pleasing single-page application to display a QR code for Google Reviews, making it easy for customers to leave feedback.",
+  "requestFramePermissions": []
+}
